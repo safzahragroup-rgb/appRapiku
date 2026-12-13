@@ -2,7 +2,7 @@
 
 **Catat Mudah, Usaha Rapi.** — Sahabat Keuangan Usaha Mikro.
 
-RapiKu adalah aplikasi web progresif (PWA) pencatatan, pengelolaan, pelaporan keuangan berstandar **SAK Indonesia untuk EMKM**, dan edukasi keuangan bagi pelaku UMKM mikro, pendamping, serta trainer di Indonesia.
+RapiKu adalah aplikasi web progresif (PWA) pencatatan, pengelolaan, pelaporan keuangan berstandar **SAK Indonesia untuk EMKM**, dan edukasi keuangan bagi pelaku UMKM mikro, pendamping.
 
 ## Fitur Utama
 
