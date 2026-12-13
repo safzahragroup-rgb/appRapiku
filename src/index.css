@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-primary: #176B4B;
+  --color-brand-secondary: #C4EEA3;
+  --color-brand-bg: #F5F7F5;
+  --color-brand-surface: #FFFFFF;
+  --color-brand-text: #20352C;
+  --color-brand-expense: #C24141;
+  --color-brand-warning: #EAB308;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #20352C;
+    background-color: #F5F7F5;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background-color: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .print-break-inside-avoid {
+    break-inside: avoid;
+  }
+}

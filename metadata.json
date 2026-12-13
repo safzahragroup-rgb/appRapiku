@@ -1,0 +1,6 @@
+{
+  "name": "RapiKu — Sahabat Keuangan Usaha Mikro",
+  "description": "Aplikasi pencatatan, pengelolaan, pelaporan keuangan sesuai SAK EMKM, dan edukasi keuangan bagi pelaku UMKM mikro di Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
